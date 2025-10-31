@@ -1,0 +1,103 @@
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  display: flex;               /* 启用弹性布局 */
+  flex-direction: column;  /* 上下排列 main + footer */
+  align-items: center;   
+  min-height: 100vh;  
+  margin: 0;
+  padding: 0;
+
+  background-color: #f7f8fa;
+  color: #323551;
+  line-height: 1.6;
+
+  
+  
+}
+
+h2{
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 4px; 
+}
+
+
+main {
+  background-color: #fff; 
+  width: 90%; 
+  max-width: 800px; 
+  padding: 40px 50px 0px 50px; 
+  border-radius: 16px; 
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08); 
+}
+
+nav {
+  display: flex;
+  justify-content: center; /* 水平居中 */
+  margin: 4px 0 20px 0;
+  
+}
+
+nav a {
+  margin: 0px 8px;
+  padding:4px 8px;
+  border-radius: 8px;;
+  text-decoration: none;
+   font-size: 15px;
+  color:#fff;
+  background-color: #4a90e2;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.stack-tags{
+  display: flex;
+  margin-top: 10px;
+}
+
+.stack-tags span{
+  
+  margin:5px;
+  background-color: #f3f4f6; /* 标签底色为浅灰 */
+  color: #333; /* 字体颜色深灰 */
+  padding: 6px 12px; /* 标签内部上下 6px、左右 12px 间距 */
+  border-radius: 20px; /* 圆角边框，使标签呈“胶囊”状 */
+  font-size: 0.9rem; /* 字体略小一点 */
+  transition: 0.3s; /* 添加过渡动画，让 hover 效果更平滑 */
+}
+
+.stack-tags span:hover {
+  background-color: #e0e7ff; /* 鼠标悬停时背景变浅蓝 */
+  color: #1e3a8a; /* 字体变深蓝 */
+}
+
+footer {
+  width: 100%;
+  width: calc(100% + 100px);            /* 扩展到左右 main padding 的范围 */
+  margin-left: -50px;                    /* 左右负 margin 抵消 main 的 padding */
+  margin-right: -50px;
+  text-align: center;
+  margin-top: 40px;
+  padding: 8px 0px;
+  font-size:80%;
+
+  background-color: rgb(233, 233, 233);
+}
+
+footer a{
+  display: inline-block;
+  padding: 5px 8px;
+  font-size: 15px;
+  text-decoration: none;
+  background-color: #4a90e2;
+  color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+
+  transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+}
+footer a:hover {
+  transform: scale(1.05);
+  background-color: #1c74da;
+}
